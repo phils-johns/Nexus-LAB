@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Nexus-LAB — Agence de marketing digital, branding et stratégie. Créons ce qui vous distingue.">
+  <meta name="theme-color" content="#7C3AED">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Nexus-LAB">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <title>Nexus-LAB — Créons ce qui vous distingue.</title>
+</head>
+<body>
+  <!-- Monochrome icon sprite (strict white/violet palette) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="ic-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2L12 2z"/><path d="M19 3v3M17.5 4.5h3"/></symbol>
+    <symbol id="ic-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="ic-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+    <symbol id="ic-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1.1 1.1L12 21l7.7-7.5 1.1-1.1a5.5 5.5 0 000-7.8z"/></symbol>
+    <symbol id="ic-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 6l-9.5 9.5-5-5L1 18"/><polyline points="17 6 23 6 23 12"/></symbol>
+    <symbol id="ic-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></symbol>
+    <symbol id="ic-cube" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/><polyline points="3 7 12 12 21 7"/><line x1="12" y1="12" x2="12" y2="22"/></symbol>
+    <symbol id="ic-flame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 7-3 7-7 0-3-1.5-5.5-3.5-7-.2 2-1.3 3.2-2.5 3.5C13.5 8.5 12 6 12 3c-3 2.5-7 6-7 12 0 4 2.6 7 7 7z"/></symbol>
+    <symbol id="ic-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><line x1="16" y1="3" x2="16" y2="7"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+    <symbol id="ic-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></symbol>
+    <symbol id="ic-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 01-8.5 8.5 8.7 8.7 0 01-4-.9L3 21l1.9-5.3a8.4 8.4 0 01-.9-4.2 8.5 8.5 0 018.5-8.5 8.4 8.4 0 018.5 8.5z"/></symbol>
+    <symbol id="ic-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></symbol>
+    <symbol id="ic-diamond" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 12 12 22 2 12 12 2"/><polygon points="12 7 17 12 12 17 7 12 12 7"/></symbol>
+    <symbol id="ic-ring" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="ic-plate" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><line x1="3" y1="5" x2="3" y2="19"/><line x1="21" y1="5" x2="21" y2="19"/></symbol>
+    <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+  </svg>
+
+  <!-- Ambient background blobs -->
+  <div class="ambient ambient--a" aria-hidden="true"></div>
+  <div class="ambient ambient--b" aria-hidden="true"></div>
+
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="topbar__brand" id="brandHome" role="button" tabindex="0" aria-label="Retour à l'accueil">
+      <div class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="40" height="40" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Nexus-LAB">
+          <defs>
+            <linearGradient id="lg" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:#8B5CF6"/>
+              <stop offset="100%" style="stop-color:#6D28D9"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#lg)"/>
+          <g fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+            <!-- N: left vertical, diagonal, right vertical (shared with L) -->
+            <polyline points="18,46 18,18 38,46 38,18"/>
+            <!-- L foot extending right from the shared vertical -->
+            <polyline points="38,46 50,46"/>
+          </g>
+        </svg>
+      </div>
+      <div class="topbar__name">
+        <span class="topbar__title">Nexus<span class="topbar__dash">-</span>LAB</span>
+        <span class="topbar__tagline">Créons ce qui vous distingue.</span>
+      </div>
+    </div>
+    <button class="topbar__cta" id="topCta" aria-label="Lancer un projet sur WhatsApp">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9z"/></svg>
+      <span>Projet</span>
+    </button>
+  </header>
+
+  <main class="main">
+
+    <!-- ==================== ONGLET 1: L'AGENCE ==================== -->
+    <section class="tab-panel is-active" id="tab-agence" role="tabpanel" aria-labelledby="nav-agence">
+      
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          Agence digitale & créative
+        </div>
+        <div class="hero__logo-wrap">
+          <div class="hero__logo-glow" aria-hidden="true"></div>
+          <svg class="hero__logo" viewBox="0 0 64 64" width="112" height="112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Nexus-LAB grand">
+            <defs>
+              <linearGradient id="lg2" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#8B5CF6"/>
+                <stop offset="100%" style="stop-color:#6D28D9"/>
+              </linearGradient>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#lg2)"/>
+            <g fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="18,46 18,18 38,46 38,18"/>
+              <polyline points="38,46 50,46"/>
+            </g>
+          </svg>
+        </div>
+        <p class="hero__eyebrow">Bienvenue chez</p>
+        <h1 class="hero__title">Nexus<span class="text-violet">-</span>LAB</h1>
+        <p class="hero__slogan">Créons ce qui vous distingue.</p>
+        <p class="hero__lead">
+          Nous transformons les marques ambitieuses en références digitales. 
+          <span class="hero__lead-accent">Plus de visibilité. Plus d'impact. Plus de clients.</span>
+        </p>
+        <button class="btn-primary btn-primary--hero" id="heroCta">
+          <span>Lancer un projet</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+        <div class="hero__trust">
+          <div class="hero__avatars" aria-hidden="true">
+            <span class="avatar" style="background:#EDE9FE; color:#7C3AED;">B</span>
+            <span class="avatar" style="background:#DDD6FE; color:#6D28D9;">M</span>
+            <span class="avatar" style="background:#C4B5FD; color:#4C1D95;">S</span>
+          </div>
+          <p class="hero__trust-text"><strong>+30 marques</strong> accompagnées avec passion</p>
+        </div>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="stats-strip">
+        <div class="stat">
+          <span class="stat__num">100<span class="stat__sym">%</span></span>
+          <span class="stat__label">Sur-mesure</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num">3</span>
+          <span class="stat__label">Piliers d'expertise</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num">24<span class="stat__sym">h</span></span>
+          <span class="stat__label">Réponse rapide</span>
+        </div>
+      </div>
+
+      <!-- Services / 3 Piliers -->
+      <div class="section-block">
+        <div class="section-head">
+          <p class="section-eyebrow">Nos expertises</p>
+          <h2 class="section-title">Les 3 piliers de <span class="text-violet">votre croissance</span></h2>
+          <p class="section-sub">Une approche complète pour faire décoller votre marque, de l'identité à l'acquisition.</p>
+        </div>
+
+        <div class="pillars">
+          <!-- Pillar 1 -->
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2l2.4 4.86L20 7.76l-4 3.9.94 5.49L12 14.77 7.06 17.15 8 11.66l-4-3.9 5.6-.9L12 2z"/>
+              </svg>
+            </div>
+            <div class="pillar-card__body">
+              <p class="pillar-card__num">Pilier 01</p>
+              <h3 class="pillar-card__title">Branding &amp; Identité</h3>
+              <p class="pillar-card__desc">Une identité de marque mémorable qui reflète votre essence et marque les esprits.</p>
+              <ul class="pillar-card__list">
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Logo &amp; charte graphique</li>
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Univers de marque complet</li>
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Supports &amp; storytelling</li>
+              </ul>
+            </div>
+            <button class="btn-outline service-wa-btn" data-service="Branding & Identité">
+              <span>Discuter de ce service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </button>
+          </article>
+
+          <!-- Pillar 2 -->
+          <article class="pillar-card pillar-card--featured">
+            <div class="pillar-card__tag">Le plus demandé</div>
+            <div class="pillar-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M23 6l-9.5 9.5-5-5L1 18"/>
+                <polyline points="17 6 23 6 23 12"/>
+              </svg>
+            </div>
+            <div class="pillar-card__body">
+              <p class="pillar-card__num">Pilier 02</p>
+              <h3 class="pillar-card__title">Marketing Digital</h3>
+              <p class="pillar-card__desc">Des campagnes qui captent l'attention, engagent votre audience et génèrent des ventes.</p>
+              <ul class="pillar-card__list">
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Réseaux sociaux &amp; contenu</li>
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Publicité Meta &amp; TikTok</li>
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Acquisition &amp; croissance</li>
+              </ul>
+            </div>
+            <button class="btn-outline service-wa-btn" data-service="Marketing Digital">
+              <span>Discuter de ce service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </button>
+          </article>
+
+          <!-- Pillar 3 -->
+          <article class="pillar-card">
+            <div class="pillar-card__icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <div class="pillar-card__body">
+              <p class="pillar-card__num">Pilier 03</p>
+              <h3 class="pillar-card__title">Stratégie &amp; Web</h3>
+              <p class="pillar-card__desc">Un positionnement clair et une présence web performante pour convertir vos visiteurs en clients.</p>
+              <ul class="pillar-card__list">
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Positionnement &amp; conseil</li>
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Création de sites web</li>
+                <li><span class="check" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Optimisation &amp; conversion</li>
+              </ul>
+            </div>
+            <button class="btn-outline service-wa-btn" data-service="Stratégie & Web">
+              <span>Discuter de ce service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </button>
+          </article>
+        </div>
+      </div>
+
+      <!-- Why us -->
+      <div class="section-block section-block--soft">
+        <div class="section-head section-head--center">
+          <p class="section-eyebrow">Pourquoi Nexus-LAB</p>
+          <h2 class="section-title">Un partenaire, <span class="text-violet">pas juste un prestataire</span></h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="why-card__icon"><svg width="24" height="24"><use href="#ic-target"/></svg></div>
+            <h3 class="why-card__title">Stratégie d'abord</h3>
+            <p class="why-card__desc">Chaque action est pensée pour servir vos objectifs business.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon"><svg width="24" height="24"><use href="#ic-sparkle"/></svg></div>
+            <h3 class="why-card__title">Créativité utile</h3>
+            <p class="why-card__desc">Un design qui séduit et qui convertit, pas juste qui décore.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon"><svg width="24" height="24"><use href="#ic-bolt"/></svg></div>
+            <h3 class="why-card__title">Réactivité totale</h3>
+            <p class="why-card__desc">On avance vite, on communique clairement, on livre.</p>
+          </div>
+          <div class="why-card">
+            <div class="why-card__icon"><svg width="24" height="24"><use href="#ic-heart"/></svg></div>
+            <h3 class="why-card__title">Proximité humaine</h3>
+            <p class="why-card__desc">Un échange direct sur WhatsApp, sans jargon inutile.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom CTA banner -->
+      <div class="cta-banner">
+        <div class="cta-banner__inner">
+          <p class="cta-banner__eyebrow">Prêt à vous démarquer ?</p>
+          <h2 class="cta-banner__title">Votre prochaine grande idée commence ici.</h2>
+          <p class="cta-banner__text">Parlons de votre projet et construisons ensemble quelque chose qui vous ressemble.</p>
+          <button class="btn-primary btn-primary--light" id="agenceBottomCta">
+            <span>Discuter sur WhatsApp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== ONGLET 2: LE LAB ==================== -->
+    <section class="tab-panel" id="tab-lab" role="tabpanel" aria-labelledby="nav-lab" hidden>
+      <div class="section-block section-block--top">
+        <div class="section-head">
+          <p class="section-eyebrow">Le Lab</p>
+          <h2 class="section-title">Des idées qui <span class="text-violet">deviennent des résultats</span></h2>
+          <p class="section-sub">Découvrez quelques projets imaginés pour inspirer votre prochaine réussite.</p>
+        </div>
+
+        <div class="filters" id="filters" aria-label="Filtrer les projets">
+          <button class="filter-pill is-active" data-filter="all">Tout</button>
+          <button class="filter-pill" data-filter="branding">Branding</button>
+          <button class="filter-pill" data-filter="marketing">Marketing</button>
+          <button class="filter-pill" data-filter="strategie">Stratégie</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="branding" data-project="0" tabindex="0" role="button" aria-label="Voir le projet Luma Cosmetics">
+            <div class="project-card__visual project-card__visual--luma">
+              <div class="project-card__visual-inner">
+                <span class="project-card__visual-icon"><svg width="42" height="42"><use href="#ic-sparkle"/></svg></span>
+                <span class="project-card__visual-name">Luma</span>
+                <span class="project-card__visual-sub">COSMETICS</span>
+              </div>
+              <div class="project-card__overlay">
+                <span class="project-card__overlay-text">Voir le projet</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag">Branding</span>
+                <span class="project-card__year">2026</span>
+              </div>
+              <h3 class="project-card__title">Luma Cosmetics</h3>
+              <p class="project-card__desc">Identité visuelle douce et premium pour une marque de soins naturels.</p>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="marketing" data-project="1" tabindex="0" role="button" aria-label="Voir le projet AfroBite">
+            <div class="project-card__visual project-card__visual--afrobite">
+              <div class="project-card__visual-inner">
+                <span class="project-card__visual-icon"><svg width="42" height="42"><use href="#ic-plate"/></svg></span>
+                <span class="project-card__visual-name">AfroBite</span>
+                <span class="project-card__visual-sub">FOOD & VIBES</span>
+              </div>
+              <div class="project-card__overlay">
+                <span class="project-card__overlay-text">Voir le projet</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag">Marketing</span>
+                <span class="project-card__year">2026</span>
+              </div>
+              <h3 class="project-card__title">AfroBite</h3>
+              <p class="project-card__desc">Campagne digitale savoureuse pour lancer un restaurant afro-fusion.</p>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="strategie" data-project="2" tabindex="0" role="button" aria-label="Voir le projet NovaPay">
+            <div class="project-card__visual project-card__visual--novapay">
+              <div class="project-card__visual-inner">
+                <span class="project-card__visual-icon"><svg width="42" height="42"><use href="#ic-diamond"/></svg></span>
+                <span class="project-card__visual-name">NovaPay</span>
+                <span class="project-card__visual-sub">FINTECH</span>
+              </div>
+              <div class="project-card__overlay">
+                <span class="project-card__overlay-text">Voir le projet</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag">Stratégie</span>
+                <span class="project-card__year">2025</span>
+              </div>
+              <h3 class="project-card__title">NovaPay</h3>
+              <p class="project-card__desc">Refonte web et positionnement pour une fintech ambitieuse.</p>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-category="branding" data-project="3" tabindex="0" role="button" aria-label="Voir le projet Maison Kora">
+            <div class="project-card__visual project-card__visual--kora">
+              <div class="project-card__visual-inner">
+                <span class="project-card__visual-icon"><svg width="42" height="42"><use href="#ic-ring"/></svg></span>
+                <span class="project-card__visual-name">Maison Kora</span>
+                <span class="project-card__visual-sub">MODE & LIFESTYLE</span>
+              </div>
+              <div class="project-card__overlay">
+                <span class="project-card__overlay-text">Voir le projet</span>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__meta">
+                <span class="tag">Branding</span>
+                <span class="project-card__year">2025</span>
+              </div>
+              <h3 class="project-card__title">Maison Kora</h3>
+              <p class="project-card__desc">Lancement d'une marque de mode au style minimaliste et affirmé.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="lab-note">
+          <div class="lab-note__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          </div>
+          <p class="lab-note__text"><strong>Votre projet ici ?</strong> Chaque grande marque a commencé par une conversation. La vôtre commence maintenant.</p>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== ONGLET 3: BRIEF EXPRESS ==================== -->
+    <section class="tab-panel" id="tab-brief" role="tabpanel" aria-labelledby="nav-brief" hidden>
+      <div class="section-block section-block--top">
+        <div class="section-head">
+          <p class="section-eyebrow">Brief Express</p>
+          <h2 class="section-title">Décrivez votre besoin en <span class="text-violet">30 secondes</span></h2>
+          <p class="section-sub">Répondez à 3 questions simples et on vous répond directement sur WhatsApp.</p>
+        </div>
+
+        <div class="brief-card">
+          <!-- Progress -->
+          <div class="brief-progress">
+            <div class="brief-progress__top">
+              <span class="brief-progress__label">Étape <span id="stepNum">1</span> / 3</span>
+              <span class="brief-progress__hint" id="stepHint">Votre besoin</span>
+            </div>
+            <div class="brief-progress__bar">
+              <div class="brief-progress__fill" id="progressFill" style="width:33.33%"></div>
+            </div>
+            <div class="brief-progress__steps" aria-hidden="true">
+              <span class="step-dot is-active" data-step-dot="1">1</span>
+              <span class="step-line"></span>
+              <span class="step-dot" data-step-dot="2">2</span>
+              <span class="step-line"></span>
+              <span class="step-dot" data-step-dot="3">3</span>
+            </div>
+          </div>
+
+          <!-- Step 1 -->
+          <div class="brief-step is-active" id="step1" data-step="1">
+            <h3 class="brief-question">Quel est votre besoin principal ?</h3>
+            <p class="brief-question__sub">Choisissez l'option qui vous correspond le mieux.</p>
+            <div class="choice-grid">
+              <button class="choice-pill" data-group="need" data-value="Créer ma marque / Logo">
+                <span class="choice-pill__icon"><svg width="20" height="20"><use href="#ic-sparkle"/></svg></span>
+                <span class="choice-pill__text">Créer ma marque / Logo</span>
+              </button>
+              <button class="choice-pill" data-group="need" data-value="Booster mes ventes / Pubs">
+                <span class="choice-pill__icon"><svg width="20" height="20"><use href="#ic-chart"/></svg></span>
+                <span class="choice-pill__text">Booster mes ventes / Pubs</span>
+              </button>
+              <button class="choice-pill" data-group="need" data-value="Créer un site / App">
+                <span class="choice-pill__icon"><svg width="20" height="20"><use href="#ic-code"/></svg></span>
+                <span class="choice-pill__text">Créer un site / App</span>
+              </button>
+              <button class="choice-pill" data-group="need" data-value="Pack complet (marque + marketing + web)">
+                <span class="choice-pill__icon"><svg width="20" height="20"><use href="#ic-cube"/></svg></span>
+                <span class="choice-pill__text">Pack complet</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="brief-step" id="step2" data-step="2">
+            <h3 class="brief-question">Quel est votre délai souhaité ?</h3>
+            <p class="brief-question__sub">On s'adapte à votre rythme.</p>
+            <div class="choice-grid">
+              <button class="choice-pill" data-group="delay" data-value="Urgent - moins de 2 semaines">
+                <span class="choice-pill__icon"><svg width="20" height="20"><use href="#ic-flame"/></svg></span>
+                <span class="choice-pill__text">Urgent — moins de 2 semaines</span>
+              </button>
+              <button class="choice-pill" data-group="delay" data-value="Ce mois-ci">
+                <span class="choice-pill__icon"><svg width="20" height="20"><use href="#ic-calendar"/></svg></span>
+                <span class="choice-pill__text">Ce mois-ci</span>
+              </button>
+              <button class="choice-pill" data-group="delay" data-value="Flexible">
+                <span class="choice-pill__icon"><svg width="20" height="20"><use href="#ic-clock"/></svg></span>
+                <span class="choice-pill__text">Flexible</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="brief-step" id="step3" data-step="3">
+            <h3 class="brief-question">Comment s'appelle votre projet ?</h3>
+            <p class="brief-question__sub">Le nom de votre entreprise, marque ou idée.</p>
+            <div class="input-wrap">
+              <label class="input-label" for="projectName">Nom de l'entreprise / projet</label>
+              <input type="text" id="projectName" class="text-input" placeholder="Ex : Maison Kora, Mon resto..." maxlength="60" autocomplete="organization">
+              <p class="input-hint">C'est tout ! On s'occupe du reste.</p>
+            </div>
+
+            <!-- Summary -->
+            <div class="brief-summary" id="briefSummary">
+              <p class="brief-summary__title">Votre brief</p>
+              <div class="brief-summary__row">
+                <span class="brief-summary__label">Besoin</span>
+                <span class="brief-summary__value" id="summaryNeed">—</span>
+              </div>
+              <div class="brief-summary__row">
+                <span class="brief-summary__label">Délai</span>
+                <span class="brief-summary__value" id="summaryDelay">—</span>
+              </div>
+              <div class="brief-summary__row">
+                <span class="brief-summary__label">Projet</span>
+                <span class="brief-summary__value" id="summaryName">—</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Error message -->
+          <p class="brief-error" id="briefError" role="alert" aria-live="polite"></p>
+
+          <!-- Actions -->
+          <div class="brief-actions">
+            <button class="btn-ghost" id="briefPrev" type="button" disabled>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+              <span>Retour</span>
+            </button>
+            <button class="btn-primary brief-next" id="briefNext" type="button">
+              <span id="briefNextText">Continuer</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="briefNextIcon"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="brief-reassurance">
+          <div class="reassurance-item">
+            <span class="reassurance-icon" aria-hidden="true"><svg width="18" height="18"><use href="#ic-chat"/></svg></span>
+            <span>Réponse humaine sur WhatsApp</span>
+          </div>
+          <div class="reassurance-item">
+            <span class="reassurance-icon" aria-hidden="true"><svg width="18" height="18"><use href="#ic-lock"/></svg></span>
+            <span>Aucune donnée stockée</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating WhatsApp Button -->
+  <a class="wa-float" id="waFloat" href="https://wa.me/22892718014?text=Bonjour%20Nexus-LAB%2C%20je%20souhaite%20discuter%20d'un%20projet." target="_blank" rel="noopener noreferrer" aria-label="Contacter Nexus-LAB sur WhatsApp">
+    <span class="wa-float__pulse" aria-hidden="true"></span>
+    <span class="wa-float__icon">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+      </svg>
+    </span>
+    <span class="wa-float__text">WhatsApp Direct</span>
+  </a>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button class="nav-item is-active" id="nav-agence" data-tab="agence" aria-controls="tab-agence" aria-selected="true">
+      <span class="nav-item__icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 9.5L12 3l9 6.5V21a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1V9.5z"/>
+        </svg>
+      </span>
+      <span class="nav-item__label">L'Agence</span>
+    </button>
+    <button class="nav-item" id="nav-lab" data-tab="lab" aria-controls="tab-lab" aria-selected="false">
+      <span class="nav-item__icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+          <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+        </svg>
+      </span>
+      <span class="nav-item__label">Le Lab</span>
+    </button>
+    <button class="nav-item" id="nav-brief" data-tab="brief" aria-controls="tab-brief" aria-selected="false">
+      <span class="nav-item__icon">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/>
+          <line x1="16" y1="17" x2="8" y2="17"/>
+          <line x1="10" y1="9" x2="8" y2="9"/>
+        </svg>
+      </span>
+      <span class="nav-item__label">Brief Express</span>
+      <span class="nav-item__badge">Go</span>
+    </button>
+  </nav>
+
+  <!-- Project Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalClose" aria-label="Fermer">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal__visual" id="modalVisual">
+        <div class="modal__visual-inner">
+          <span class="modal__visual-icon" id="modalIcon"></span>
+          <span class="modal__visual-name" id="modalVisualName"></span>
+          <span class="modal__visual-sub" id="modalVisualSub"></span>
+        </div>
+      </div>
+      <div class="modal__content">
+        <div class="modal__meta">
+          <span class="tag" id="modalTag"></span>
+          <span class="modal__year" id="modalYear"></span>
+        </div>
+        <h3 class="modal__title" id="modalTitle"></h3>
+        <p class="modal__desc" id="modalDesc"></p>
+        <div class="modal__deliverables">
+          <p class="modal__deliverables-title">Ce que nous avons livré</p>
+          <ul class="modal__deliverables-list" id="modalDeliverables"></ul>
+        </div>
+        <div class="modal__result">
+          <span class="modal__result-icon" aria-hidden="true"><svg width="22" height="22"><use href="#ic-target"/></svg></span>
+          <p class="modal__result-text" id="modalResult"></p>
+        </div>
+        <button class="btn-primary btn-primary--full" id="modalCta">
+          <span>Je veux un résultat similaire</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
